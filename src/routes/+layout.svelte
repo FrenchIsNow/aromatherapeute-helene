@@ -108,7 +108,7 @@
     <div class="footer-bottom">
       <p>&copy; 2026 Hélène Rousseau — Aromathérapeute. Tous droits réservés.</p>
       <p class="footer-legal">Les huiles essentielles ne remplacent pas un traitement médical. Consultez votre médecin.</p>
-      <p class="footer-mentions"><a href="https://mindzy.me/mentions-legales" target="_blank" rel="noopener noreferrer">Mentions légales</a></p>
+      <p class="footer-mentions"><a href="https://mindzy.me/fr/legal/mentions/redirect?site=aromatherapeute-helene" target="_blank" rel="noopener noreferrer">Mentions légales</a></p>
       <p class="footer-credit">Site créé par <a href="https://mindzy.me" target="_blank" rel="noopener noreferrer">Mindzy</a></p>
       <a href="mailto:contact@mindzy.me" style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" aria-hidden="true" tabindex="-1">contact@mindzy.me</a>
     </div>
@@ -222,6 +222,7 @@
     z-index: 1000;
     padding: 20px 24px;
     transition: all var(--transition);
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.15) 60%, transparent 100%);
   }
 
   .nav.scrolled {
@@ -247,8 +248,14 @@
     font-family: var(--font-heading);
     font-size: 1.3rem;
     font-weight: 600;
-    color: var(--deep-green);
+    color: white;
     transition: color var(--transition);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav.scrolled .nav-logo {
+    color: var(--deep-green);
+    text-shadow: none;
   }
 
   .logo-leaf {
@@ -264,13 +271,24 @@
   .nav-link {
     font-size: 0.88rem;
     font-weight: 500;
-    color: var(--deep-green);
+    color: rgba(255, 255, 255, 0.92);
     padding: 8px 14px;
     border-radius: 50px;
     transition: all var(--transition);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
   }
 
   .nav-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+  }
+
+  .nav.scrolled .nav-link {
+    color: var(--deep-green);
+    text-shadow: none;
+  }
+
+  .nav.scrolled .nav-link:hover {
     background: var(--mint-bg);
     color: var(--forest);
   }
@@ -307,9 +325,13 @@
   .toggle-bar {
     width: 24px;
     height: 2px;
-    background: var(--deep-green);
+    background: white;
     border-radius: 2px;
     transition: all var(--transition);
+  }
+
+  .nav.scrolled .toggle-bar {
+    background: var(--deep-green);
   }
 
   .toggle-bar.open:nth-child(1) {
